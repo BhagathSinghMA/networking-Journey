@@ -1,31 +1,37 @@
-# Getting Started with Cisco Packet Tracer
+# Getting Started with Cisco Packet Tracer: My Networking Learning Journey
 
-## Overview
+## Introduction
 
-This documentation covers my introduction to Cisco Packet Tracer through Cisco Networking Academy.
+I'm learning the basics of computer networking: how devices communicate with each other and how networks operate. As part of that, I completed Cisco Networking Academy's Getting Started with Cisco Packet Tracer course.
 
-The course introduced the Packet Tracer interface, network device deployment, GUI and CLI configuration, Logical and Physical modes, and building a simple network.
+## What is Cisco Packet Tracer?
 
-## Topics Covered
+Cisco Packet Tracer is a network simulation tool for building, configuring and exploring virtual networks. You can experiment with network devices and see how networks work without any physical equipment.
 
-- Packet Tracer installation and interface.
-- Network device deployment.
-- GUI and CLI configuration.
-- Logical and Physical workspaces.
-- Packet Tracer file types.
-- Building a simple home network.
+## Topics covered
 
-## Practical Lab: Create a Simple Network
+### Module 1: Download and use Cisco Packet Tracer
 
-### Objective
+* Installing Cisco Packet Tracer
+* Understanding the interface
+* Deploying network devices
+* Exploring GUI and CLI configuration
+* Understanding Logical and Physical modes
+![Simple Network Topology](screenshots/Logical%20and%20Physical%20modes.png)
 
-Build a simple home network using Cisco Packet Tracer and explore how different network devices connect.
+### Module 2: Create a Cisco Packet Tracer network
+![Simple Network Topology](screenshots/Create%20a%20Simple%20Network.png)
 
-### Network Topology
+* Understanding Packet Tracer file types
+* Exploring Packet Tracer assessments
+* Building a home network
+* Working through the Create a Simple Network activity
+
+## Practical activity: Create a Simple Network
 
 ![Simple Network Topology](screenshots/Building%20a%20home%20network.png)
 
-### Devices Used
+I started building a simple home network in the Logical Workspace using these devices:
 
 | Device | Quantity | Purpose |
 |---|---:|---|
@@ -36,43 +42,46 @@ Build a simple home network using Cisco Packet Tracer and explore how different 
 | Internet Cloud | 1 | Represents Internet connectivity |
 | Server | 1 | Represents a network server |
 
-### Network Connections
 
-1. PC → Wireless Router (wired).
-2. Laptop → Wireless Router (wireless).
-3. Wireless Router → Cable Modem.
-4. Cable Modem → Internet Cloud.
-5. Internet Cloud → Server (`cisco.srv`).
+I connected them like this:
 
-### Observations
+* PC to the wireless router, wired
+* Laptop to the wireless router, wireless
+* Wireless router to the cable modem
+* Cable modem to the Internet cloud
+* Internet cloud to the server
 
-- Explored wired and wireless network connections.
-- Observed how end devices connect through a wireless router.
-- Understood the role of a cable modem.
-- Explored the connection between a home network and the Internet.
-- Identified network link indicators in Packet Tracer.
+## What I observed
 
-### Learning Outcomes
+1. Wired and wireless devices can connect to the same network.
+2. The wireless router connects the end devices.
+3. The cable modem provides the connection between the router and the Internet.
+4. I saw how devices are represented and connected in the Logical Workspace.
+5. The link indicators show the status of each connection.
 
-- Understood basic home network architecture.
-- Identified common networking devices.
-- Explored wired and wireless connectivity.
-- Gained practical experience using the Packet Tracer Logical Workspace.
+This activity helped me understand how a basic home network is put together.
 
-## Tools Used
+## Key takeaways
 
-- Cisco Packet Tracer
-- Cisco Networking Academy
+1. What Packet Tracer is used for in network simulation
+2. How to get around the interface and deploy devices
+3. GUI and CLI configuration
+4. Logical and Physical modes
+5. Building a simple network with wired and wireless connections
+6. How end devices, routers, modems and the Internet relate to each other
 
-## Learning Resources
+## Tools and resources
 
-- [Cisco Networking Academy](https://www.netacad.com/)
-- [Cisco Packet Tracer](https://www.netacad.com/courses/packet-tracer)
+* Cisco Packet Tracer, the network simulation tool
+* Cisco Networking Academy, the learning platform
+* Practical activities in `.pka` and `.pksz` files
 
 ## Course Certificate
 
 Successfully completed the Getting Started with Cisco Packet Tracer course offered by Cisco Networking Academy.
 
----
+## Conclusion
 
-*This repository documents my networking learning journey through practical exercises, experiments and technical notes.*
+The course introduced me to Packet Tracer and what it can do for exploring networks. Building a home network helped me visualize how different devices connect and communicate.
+
+I want to keep learning networking through practical experiments, writing up concepts in my own words and building a strong understanding of how computer networks work.
