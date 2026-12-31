@@ -17,10 +17,11 @@ Cisco Packet Tracer is a network simulation tool for building, configuring and e
 * Deploying network devices
 * Exploring GUI and CLI configuration
 * Understanding Logical and Physical modes
+
 ![Simple Network Topology](screenshots/Logical%20and%20Physical%20modes.png)
 
 ### Module 2: Create a Cisco Packet Tracer network
-![Simple Network Topology](screenshots/Create%20a%20Simple%20Network.png)
+![Simple Network Topology](screenshots/Building%20a%20home%20network.png)
 
 * Understanding Packet Tracer file types
 * Exploring Packet Tracer assessments
@@ -29,7 +30,7 @@ Cisco Packet Tracer is a network simulation tool for building, configuring and e
 
 ## Practical activity: Create a Simple Network
 
-![Simple Network Topology](screenshots/Building%20a%20home%20network.png)
+![Simple Network Topology](screenshots/Create%20a%20Simple%20Network.png)
 
 I started building a simple home network in the Logical Workspace using these devices:
 
